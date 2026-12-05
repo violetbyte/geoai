@@ -1,0 +1,209 @@
+{
+    "model_path": "C:\\EVS\\outputs\\classification\\final_k4\\models\\k4_final_model.joblib",
+    "model_checks": {
+        "cluster_count": true,
+        "feature_count": true,
+        "n_clusters": true,
+        "init": true,
+        "n_init": true,
+        "batch_size": true,
+        "max_iter": true,
+        "max_no_improvement": true,
+        "reassignment_ratio": true,
+        "tol": true,
+        "random_state": true
+    },
+    "scenes_discovered": 6,
+    "scenes_successful": 6,
+    "scenes_failed": 0,
+    "scene_results": [
+        {
+            "scene": "scene_001_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_001_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_001_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2415109,
+            "invalid_pixels": 0,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 901148,
+                "2": 8218,
+                "3": 1466597,
+                "4": 39146
+            }
+        },
+        {
+            "scene": "scene_002_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_002_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_002_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2415109,
+            "invalid_pixels": 0,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 1126664,
+                "2": 12223,
+                "3": 1261329,
+                "4": 14893
+            }
+        },
+        {
+            "scene": "scene_003_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_003_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_003_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2495520,
+            "invalid_pixels": 13532,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 1147979,
+                "2": 267412,
+                "3": 991734,
+                "4": 88395
+            }
+        },
+        {
+            "scene": "scene_004_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_004_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_004_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2509051,
+            "invalid_pixels": 1,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 625385,
+                "2": 182310,
+                "3": 1668651,
+                "4": 32705
+            }
+        },
+        {
+            "scene": "scene_005_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_005_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_005_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2228127,
+            "invalid_pixels": 1,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 507608,
+                "2": 11370,
+                "3": 1702213,
+                "4": 6936
+            }
+        },
+        {
+            "scene": "scene_006_features",
+            "input": "C:\\EVS\\data\\processed\\normalized_features\\scene_006_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_006_features_k4_final_clusters.tif",
+            "status": "PASS",
+            "checks": {
+                "dimensions": true,
+                "crs": true,
+                "transform": true,
+                "band_count": true,
+                "dtype": true,
+                "nodata_value": true,
+                "input_feature_count": true,
+                "validity_mask": true,
+                "cluster_values": true,
+                "pixel_count": true,
+                "valid_pixel_count": true,
+                "invalid_pixel_count": true,
+                "cluster_distribution": true,
+                "cluster_counts_sum": true
+            },
+            "valid_pixels": 2228128,
+            "invalid_pixels": 0,
+            "unexpected_values": 0,
+            "cluster_counts": {
+                "1": 1941085,
+                "2": 13708,
+                "3": 272388,
+                "4": 947
+            }
+        }
+    ],
+    "failures": [],
+    "overall_status": "PASS"
+}

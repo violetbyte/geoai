@@ -1,0 +1,292 @@
+{
+    "cluster_count": 4,
+    "reference_model": "C:\\EVS\\outputs\\classification\\experiments\\k4\\k4_kmeans_model.joblib",
+    "training_samples": 60000,
+    "evaluation_samples": 30000,
+    "initialization_counts": [
+        20
+    ],
+    "max_iter_values": [
+        100,
+        300,
+        500
+    ],
+    "experiment_seeds": [
+        11,
+        29,
+        57,
+        101,
+        202,
+        303,
+        404,
+        505,
+        606,
+        707
+    ],
+    "sample_seed": 999,
+    "summary": {
+        "20": {
+            "100": {
+                "successful_runs": 10,
+                "mean_agreement": 93.2113,
+                "minimum_agreement": 72.7633,
+                "maximum_agreement": 98.83,
+                "mean_ari": 0.822418,
+                "mean_inertia": 128688.1133,
+                "minimum_inertia": 126232.9766,
+                "maximum_inertia": 148722.7344,
+                "mean_iterations": 2.0
+            },
+            "300": {
+                "successful_runs": 10,
+                "mean_agreement": 93.2113,
+                "minimum_agreement": 72.7633,
+                "maximum_agreement": 98.83,
+                "mean_ari": 0.822418,
+                "mean_inertia": 128688.1133,
+                "minimum_inertia": 126232.9766,
+                "maximum_inertia": 148722.7344,
+                "mean_iterations": 2.0
+            },
+            "500": {
+                "successful_runs": 10,
+                "mean_agreement": 93.2113,
+                "minimum_agreement": 72.7633,
+                "maximum_agreement": 98.83,
+                "mean_ari": 0.822418,
+                "mean_inertia": 128688.1133,
+                "minimum_inertia": 126232.9766,
+                "maximum_inertia": 148722.7344,
+                "mean_iterations": 2.0
+            }
+        }
+    },
+    "results": {
+        "20": {
+            "100": {
+                "11": {
+                    "status": "success",
+                    "agreement_percentage": 97.4233,
+                    "adjusted_rand_index": 0.906584,
+                    "inertia": 126441.5625,
+                    "iterations": 1
+                },
+                "29": {
+                    "status": "success",
+                    "agreement_percentage": 92.4967,
+                    "adjusted_rand_index": 0.755009,
+                    "inertia": 126461.375,
+                    "iterations": 2
+                },
+                "57": {
+                    "status": "success",
+                    "agreement_percentage": 97.2767,
+                    "adjusted_rand_index": 0.905714,
+                    "inertia": 126333.0234375,
+                    "iterations": 2
+                },
+                "101": {
+                    "status": "success",
+                    "agreement_percentage": 92.15,
+                    "adjusted_rand_index": 0.735609,
+                    "inertia": 126232.9765625,
+                    "iterations": 2
+                },
+                "202": {
+                    "status": "success",
+                    "agreement_percentage": 90.6267,
+                    "adjusted_rand_index": 0.688093,
+                    "inertia": 126520.328125,
+                    "iterations": 2
+                },
+                "303": {
+                    "status": "success",
+                    "agreement_percentage": 98.14,
+                    "adjusted_rand_index": 0.932967,
+                    "inertia": 126495.78125,
+                    "iterations": 4
+                },
+                "404": {
+                    "status": "success",
+                    "agreement_percentage": 98.83,
+                    "adjusted_rand_index": 0.957653,
+                    "inertia": 126760.09375,
+                    "iterations": 3
+                },
+                "505": {
+                    "status": "success",
+                    "agreement_percentage": 93.93,
+                    "adjusted_rand_index": 0.798122,
+                    "inertia": 126279.9921875,
+                    "iterations": 1
+                },
+                "606": {
+                    "status": "success",
+                    "agreement_percentage": 72.7633,
+                    "adjusted_rand_index": 0.601417,
+                    "inertia": 148722.734375,
+                    "iterations": 2
+                },
+                "707": {
+                    "status": "success",
+                    "agreement_percentage": 98.4767,
+                    "adjusted_rand_index": 0.943009,
+                    "inertia": 126633.265625,
+                    "iterations": 1
+                }
+            },
+            "300": {
+                "11": {
+                    "status": "success",
+                    "agreement_percentage": 97.4233,
+                    "adjusted_rand_index": 0.906584,
+                    "inertia": 126441.5625,
+                    "iterations": 1
+                },
+                "29": {
+                    "status": "success",
+                    "agreement_percentage": 92.4967,
+                    "adjusted_rand_index": 0.755009,
+                    "inertia": 126461.375,
+                    "iterations": 2
+                },
+                "57": {
+                    "status": "success",
+                    "agreement_percentage": 97.2767,
+                    "adjusted_rand_index": 0.905714,
+                    "inertia": 126333.0234375,
+                    "iterations": 2
+                },
+                "101": {
+                    "status": "success",
+                    "agreement_percentage": 92.15,
+                    "adjusted_rand_index": 0.735609,
+                    "inertia": 126232.9765625,
+                    "iterations": 2
+                },
+                "202": {
+                    "status": "success",
+                    "agreement_percentage": 90.6267,
+                    "adjusted_rand_index": 0.688093,
+                    "inertia": 126520.328125,
+                    "iterations": 2
+                },
+                "303": {
+                    "status": "success",
+                    "agreement_percentage": 98.14,
+                    "adjusted_rand_index": 0.932967,
+                    "inertia": 126495.78125,
+                    "iterations": 4
+                },
+                "404": {
+                    "status": "success",
+                    "agreement_percentage": 98.83,
+                    "adjusted_rand_index": 0.957653,
+                    "inertia": 126760.09375,
+                    "iterations": 3
+                },
+                "505": {
+                    "status": "success",
+                    "agreement_percentage": 93.93,
+                    "adjusted_rand_index": 0.798122,
+                    "inertia": 126279.9921875,
+                    "iterations": 1
+                },
+                "606": {
+                    "status": "success",
+                    "agreement_percentage": 72.7633,
+                    "adjusted_rand_index": 0.601417,
+                    "inertia": 148722.734375,
+                    "iterations": 2
+                },
+                "707": {
+                    "status": "success",
+                    "agreement_percentage": 98.4767,
+                    "adjusted_rand_index": 0.943009,
+                    "inertia": 126633.265625,
+                    "iterations": 1
+                }
+            },
+            "500": {
+                "11": {
+                    "status": "success",
+                    "agreement_percentage": 97.4233,
+                    "adjusted_rand_index": 0.906584,
+                    "inertia": 126441.5625,
+                    "iterations": 1
+                },
+                "29": {
+                    "status": "success",
+                    "agreement_percentage": 92.4967,
+                    "adjusted_rand_index": 0.755009,
+                    "inertia": 126461.375,
+                    "iterations": 2
+                },
+                "57": {
+                    "status": "success",
+                    "agreement_percentage": 97.2767,
+                    "adjusted_rand_index": 0.905714,
+                    "inertia": 126333.0234375,
+                    "iterations": 2
+                },
+                "101": {
+                    "status": "success",
+                    "agreement_percentage": 92.15,
+                    "adjusted_rand_index": 0.735609,
+                    "inertia": 126232.9765625,
+                    "iterations": 2
+                },
+                "202": {
+                    "status": "success",
+                    "agreement_percentage": 90.6267,
+                    "adjusted_rand_index": 0.688093,
+                    "inertia": 126520.328125,
+                    "iterations": 2
+                },
+                "303": {
+                    "status": "success",
+                    "agreement_percentage": 98.14,
+                    "adjusted_rand_index": 0.932967,
+                    "inertia": 126495.78125,
+                    "iterations": 4
+                },
+                "404": {
+                    "status": "success",
+                    "agreement_percentage": 98.83,
+                    "adjusted_rand_index": 0.957653,
+                    "inertia": 126760.09375,
+                    "iterations": 3
+                },
+                "505": {
+                    "status": "success",
+                    "agreement_percentage": 93.93,
+                    "adjusted_rand_index": 0.798122,
+                    "inertia": 126279.9921875,
+                    "iterations": 1
+                },
+                "606": {
+                    "status": "success",
+                    "agreement_percentage": 72.7633,
+                    "adjusted_rand_index": 0.601417,
+                    "inertia": 148722.734375,
+                    "iterations": 2
+                },
+                "707": {
+                    "status": "success",
+                    "agreement_percentage": 98.4767,
+                    "adjusted_rand_index": 0.943009,
+                    "inertia": 126633.265625,
+                    "iterations": 1
+                }
+            }
+        }
+    },
+    "limitations": [
+        "Agreement is measured against the existing reference model",
+        "Cluster labels are aligned before calculating agreement",
+        "All experiments use the same fixed training and evaluation samples",
+        "Higher agreement does not establish environmental accuracy",
+        "max_iter is an upper limit and the algorithm may converge earlier",
+        "MiniBatchKMeans results can remain sensitive to initialization"
+    ]
+}

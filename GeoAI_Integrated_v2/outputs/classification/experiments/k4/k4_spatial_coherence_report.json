@@ -1,0 +1,236 @@
+{
+    "algorithm": "8-neighbour connected components",
+    "total_scenes": 6,
+    "successful_scenes": 6,
+    "failed_scenes": 0,
+    "connectivity": "8-neighbour",
+    "results": {
+        "scene_001": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 1583581,
+                    "connected_components": 2906,
+                    "largest_component_pixels": 1312505,
+                    "largest_component_percentage": 82.8821,
+                    "isolated_pixels": 601,
+                    "isolated_pixel_percentage": 0.038
+                },
+                "2": {
+                    "total_pixels": 39218,
+                    "connected_components": 57,
+                    "largest_component_pixels": 26740,
+                    "largest_component_percentage": 68.183,
+                    "isolated_pixels": 14,
+                    "isolated_pixel_percentage": 0.0357
+                },
+                "3": {
+                    "total_pixels": 786212,
+                    "connected_components": 4289,
+                    "largest_component_pixels": 711186,
+                    "largest_component_percentage": 90.4573,
+                    "isolated_pixels": 1013,
+                    "isolated_pixel_percentage": 0.1288
+                },
+                "4": {
+                    "total_pixels": 6098,
+                    "connected_components": 374,
+                    "largest_component_pixels": 1145,
+                    "largest_component_percentage": 18.7766,
+                    "isolated_pixels": 92,
+                    "isolated_pixel_percentage": 1.5087
+                }
+            }
+        },
+        "scene_002": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 1516234,
+                    "connected_components": 4279,
+                    "largest_component_pixels": 1178319,
+                    "largest_component_percentage": 77.7135,
+                    "isolated_pixels": 1187,
+                    "isolated_pixel_percentage": 0.0783
+                },
+                "2": {
+                    "total_pixels": 14889,
+                    "connected_components": 8,
+                    "largest_component_pixels": 13493,
+                    "largest_component_percentage": 90.624,
+                    "isolated_pixels": 1,
+                    "isolated_pixel_percentage": 0.0067
+                },
+                "3": {
+                    "total_pixels": 875150,
+                    "connected_components": 8320,
+                    "largest_component_pixels": 510759,
+                    "largest_component_percentage": 58.3625,
+                    "isolated_pixels": 2043,
+                    "isolated_pixel_percentage": 0.2334
+                },
+                "4": {
+                    "total_pixels": 8836,
+                    "connected_components": 521,
+                    "largest_component_pixels": 1424,
+                    "largest_component_percentage": 16.1159,
+                    "isolated_pixels": 117,
+                    "isolated_pixel_percentage": 1.3241
+                }
+            }
+        },
+        "scene_003": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 1173218,
+                    "connected_components": 7666,
+                    "largest_component_pixels": 318380,
+                    "largest_component_percentage": 27.1373,
+                    "isolated_pixels": 2024,
+                    "isolated_pixel_percentage": 0.1725
+                },
+                "2": {
+                    "total_pixels": 87748,
+                    "connected_components": 544,
+                    "largest_component_pixels": 41158,
+                    "largest_component_percentage": 46.9048,
+                    "isolated_pixels": 93,
+                    "isolated_pixel_percentage": 0.106
+                },
+                "3": {
+                    "total_pixels": 1019881,
+                    "connected_components": 7931,
+                    "largest_component_pixels": 783411,
+                    "largest_component_percentage": 76.814,
+                    "isolated_pixels": 1933,
+                    "isolated_pixel_percentage": 0.1895
+                },
+                "4": {
+                    "total_pixels": 214673,
+                    "connected_components": 6347,
+                    "largest_component_pixels": 4536,
+                    "largest_component_percentage": 2.113,
+                    "isolated_pixels": 1276,
+                    "isolated_pixel_percentage": 0.5944
+                }
+            }
+        },
+        "scene_004": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 1786495,
+                    "connected_components": 3192,
+                    "largest_component_pixels": 1146631,
+                    "largest_component_percentage": 64.1833,
+                    "isolated_pixels": 813,
+                    "isolated_pixel_percentage": 0.0455
+                },
+                "2": {
+                    "total_pixels": 33760,
+                    "connected_components": 104,
+                    "largest_component_pixels": 26685,
+                    "largest_component_percentage": 79.0432,
+                    "isolated_pixels": 15,
+                    "isolated_pixel_percentage": 0.0444
+                },
+                "3": {
+                    "total_pixels": 540458,
+                    "connected_components": 10490,
+                    "largest_component_pixels": 27416,
+                    "largest_component_percentage": 5.0727,
+                    "isolated_pixels": 2315,
+                    "isolated_pixel_percentage": 0.4283
+                },
+                "4": {
+                    "total_pixels": 148338,
+                    "connected_components": 6086,
+                    "largest_component_pixels": 3229,
+                    "largest_component_percentage": 2.1768,
+                    "isolated_pixels": 1235,
+                    "isolated_pixel_percentage": 0.8326
+                }
+            }
+        },
+        "scene_005": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 1834457,
+                    "connected_components": 1957,
+                    "largest_component_pixels": 1797229,
+                    "largest_component_percentage": 97.9706,
+                    "isolated_pixels": 494,
+                    "isolated_pixel_percentage": 0.0269
+                },
+                "2": {
+                    "total_pixels": 7318,
+                    "connected_components": 657,
+                    "largest_component_pixels": 346,
+                    "largest_component_percentage": 4.7281,
+                    "isolated_pixels": 138,
+                    "isolated_pixel_percentage": 1.8858
+                },
+                "3": {
+                    "total_pixels": 378368,
+                    "connected_components": 15288,
+                    "largest_component_pixels": 78602,
+                    "largest_component_percentage": 20.774,
+                    "isolated_pixels": 3193,
+                    "isolated_pixel_percentage": 0.8439
+                },
+                "4": {
+                    "total_pixels": 7984,
+                    "connected_components": 1037,
+                    "largest_component_pixels": 461,
+                    "largest_component_percentage": 5.774,
+                    "isolated_pixels": 334,
+                    "isolated_pixel_percentage": 4.1834
+                }
+            }
+        },
+        "scene_006": {
+            "status": "success",
+            "clusters": {
+                "1": {
+                    "total_pixels": 574784,
+                    "connected_components": 8716,
+                    "largest_component_pixels": 171839,
+                    "largest_component_percentage": 29.8963,
+                    "isolated_pixels": 1999,
+                    "isolated_pixel_percentage": 0.3478
+                },
+                "2": {
+                    "total_pixels": 814,
+                    "connected_components": 17,
+                    "largest_component_pixels": 320,
+                    "largest_component_percentage": 39.312,
+                    "isolated_pixels": 2,
+                    "isolated_pixel_percentage": 0.2457
+                },
+                "3": {
+                    "total_pixels": 1644863,
+                    "connected_components": 4288,
+                    "largest_component_pixels": 1553011,
+                    "largest_component_percentage": 94.4158,
+                    "isolated_pixels": 846,
+                    "isolated_pixel_percentage": 0.0514
+                },
+                "4": {
+                    "total_pixels": 7667,
+                    "connected_components": 1108,
+                    "largest_component_pixels": 495,
+                    "largest_component_percentage": 6.4562,
+                    "isolated_pixels": 364,
+                    "isolated_pixel_percentage": 4.7476
+                }
+            }
+        }
+    },
+    "limitations": [
+        "Spatial coherence does not prove land-cover correctness",
+        "Connected components depend on image resolution",
+        "Cluster geometry is not equivalent to ecological habitat structure"
+    ]
+}

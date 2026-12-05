@@ -1,0 +1,601 @@
+{
+    "cluster_count": 4,
+    "n_init": 20,
+    "max_iter": 100,
+    "max_no_improvement": 10,
+    "reassignment_ratios": [
+        0.0,
+        0.01,
+        0.05,
+        0.1
+    ],
+    "experiment_seeds": [
+        11,
+        29,
+        57,
+        101,
+        202,
+        303,
+        404,
+        505,
+        606,
+        707
+    ],
+    "training_samples": 60000,
+    "evaluation_samples": 30000,
+    "summary": {
+        "0.0": {
+            "successful_runs": 10,
+            "mean_agreement": 93.2113,
+            "minimum_agreement": 72.7633,
+            "maximum_agreement": 98.83,
+            "mean_ari": 0.822418,
+            "mean_inertia": 128688.1133,
+            "mean_iterations": 2.0
+        },
+        "0.01": {
+            "successful_runs": 10,
+            "mean_agreement": 93.2113,
+            "minimum_agreement": 72.7633,
+            "maximum_agreement": 98.83,
+            "mean_ari": 0.822418,
+            "mean_inertia": 128688.1133,
+            "mean_iterations": 2.0
+        },
+        "0.05": {
+            "successful_runs": 10,
+            "mean_agreement": 66.197,
+            "minimum_agreement": 51.6533,
+            "maximum_agreement": 76.6,
+            "mean_ari": 0.464128,
+            "mean_inertia": 158618.0516,
+            "mean_iterations": 2.5
+        },
+        "0.1": {
+            "successful_runs": 10,
+            "mean_agreement": 56.507,
+            "minimum_agreement": 45.65,
+            "maximum_agreement": 72.6233,
+            "mean_ari": 0.343229,
+            "mean_inertia": 171691.3094,
+            "mean_iterations": 3.1
+        }
+    },
+    "results": {
+        "0.0": {
+            "11": {
+                "status": "success",
+                "agreement_percentage": 97.4233,
+                "adjusted_rand_index": 0.906584,
+                "inertia": 126441.5625,
+                "iterations": 1,
+                "cluster_counts": [
+                    16917,
+                    11867,
+                    381,
+                    835
+                ]
+            },
+            "29": {
+                "status": "success",
+                "agreement_percentage": 92.4967,
+                "adjusted_rand_index": 0.755009,
+                "inertia": 126461.375,
+                "iterations": 2,
+                "cluster_counts": [
+                    12788,
+                    15720,
+                    1122,
+                    370
+                ]
+            },
+            "57": {
+                "status": "success",
+                "agreement_percentage": 97.2767,
+                "adjusted_rand_index": 0.905714,
+                "inertia": 126333.0234375,
+                "iterations": 2,
+                "cluster_counts": [
+                    905,
+                    16935,
+                    11792,
+                    368
+                ]
+            },
+            "101": {
+                "status": "success",
+                "agreement_percentage": 92.15,
+                "adjusted_rand_index": 0.735609,
+                "inertia": 126232.9765625,
+                "iterations": 2,
+                "cluster_counts": [
+                    13130,
+                    15495,
+                    997,
+                    378
+                ]
+            },
+            "202": {
+                "status": "success",
+                "agreement_percentage": 90.6267,
+                "adjusted_rand_index": 0.688093,
+                "inertia": 126520.328125,
+                "iterations": 2,
+                "cluster_counts": [
+                    13555,
+                    15056,
+                    1019,
+                    370
+                ]
+            },
+            "303": {
+                "status": "success",
+                "agreement_percentage": 98.14,
+                "adjusted_rand_index": 0.932967,
+                "inertia": 126495.78125,
+                "iterations": 4,
+                "cluster_counts": [
+                    11657,
+                    17132,
+                    844,
+                    367
+                ]
+            },
+            "404": {
+                "status": "success",
+                "agreement_percentage": 98.83,
+                "adjusted_rand_index": 0.957653,
+                "inertia": 126760.09375,
+                "iterations": 3,
+                "cluster_counts": [
+                    775,
+                    17326,
+                    368,
+                    11531
+                ]
+            },
+            "505": {
+                "status": "success",
+                "agreement_percentage": 93.93,
+                "adjusted_rand_index": 0.798122,
+                "inertia": 126279.9921875,
+                "iterations": 1,
+                "cluster_counts": [
+                    388,
+                    16077,
+                    1036,
+                    12499
+                ]
+            },
+            "606": {
+                "status": "success",
+                "agreement_percentage": 72.7633,
+                "adjusted_rand_index": 0.601417,
+                "inertia": 148722.734375,
+                "iterations": 2,
+                "cluster_counts": [
+                    15063,
+                    8842,
+                    781,
+                    5314
+                ]
+            },
+            "707": {
+                "status": "success",
+                "agreement_percentage": 98.4767,
+                "adjusted_rand_index": 0.943009,
+                "inertia": 126633.265625,
+                "iterations": 1,
+                "cluster_counts": [
+                    11635,
+                    17200,
+                    796,
+                    369
+                ]
+            }
+        },
+        "0.01": {
+            "11": {
+                "status": "success",
+                "agreement_percentage": 97.4233,
+                "adjusted_rand_index": 0.906584,
+                "inertia": 126441.5625,
+                "iterations": 1,
+                "cluster_counts": [
+                    16917,
+                    11867,
+                    381,
+                    835
+                ]
+            },
+            "29": {
+                "status": "success",
+                "agreement_percentage": 92.4967,
+                "adjusted_rand_index": 0.755009,
+                "inertia": 126461.375,
+                "iterations": 2,
+                "cluster_counts": [
+                    12788,
+                    15720,
+                    1122,
+                    370
+                ]
+            },
+            "57": {
+                "status": "success",
+                "agreement_percentage": 97.2767,
+                "adjusted_rand_index": 0.905714,
+                "inertia": 126333.0234375,
+                "iterations": 2,
+                "cluster_counts": [
+                    905,
+                    16935,
+                    11792,
+                    368
+                ]
+            },
+            "101": {
+                "status": "success",
+                "agreement_percentage": 92.15,
+                "adjusted_rand_index": 0.735609,
+                "inertia": 126232.9765625,
+                "iterations": 2,
+                "cluster_counts": [
+                    13130,
+                    15495,
+                    997,
+                    378
+                ]
+            },
+            "202": {
+                "status": "success",
+                "agreement_percentage": 90.6267,
+                "adjusted_rand_index": 0.688093,
+                "inertia": 126520.328125,
+                "iterations": 2,
+                "cluster_counts": [
+                    13555,
+                    15056,
+                    1019,
+                    370
+                ]
+            },
+            "303": {
+                "status": "success",
+                "agreement_percentage": 98.14,
+                "adjusted_rand_index": 0.932967,
+                "inertia": 126495.78125,
+                "iterations": 4,
+                "cluster_counts": [
+                    11657,
+                    17132,
+                    844,
+                    367
+                ]
+            },
+            "404": {
+                "status": "success",
+                "agreement_percentage": 98.83,
+                "adjusted_rand_index": 0.957653,
+                "inertia": 126760.09375,
+                "iterations": 3,
+                "cluster_counts": [
+                    775,
+                    17326,
+                    368,
+                    11531
+                ]
+            },
+            "505": {
+                "status": "success",
+                "agreement_percentage": 93.93,
+                "adjusted_rand_index": 0.798122,
+                "inertia": 126279.9921875,
+                "iterations": 1,
+                "cluster_counts": [
+                    388,
+                    16077,
+                    1036,
+                    12499
+                ]
+            },
+            "606": {
+                "status": "success",
+                "agreement_percentage": 72.7633,
+                "adjusted_rand_index": 0.601417,
+                "inertia": 148722.734375,
+                "iterations": 2,
+                "cluster_counts": [
+                    15063,
+                    8842,
+                    781,
+                    5314
+                ]
+            },
+            "707": {
+                "status": "success",
+                "agreement_percentage": 98.4767,
+                "adjusted_rand_index": 0.943009,
+                "inertia": 126633.265625,
+                "iterations": 1,
+                "cluster_counts": [
+                    11635,
+                    17200,
+                    796,
+                    369
+                ]
+            }
+        },
+        "0.05": {
+            "11": {
+                "status": "success",
+                "agreement_percentage": 56.98,
+                "adjusted_rand_index": 0.299678,
+                "inertia": 175490.203125,
+                "iterations": 2,
+                "cluster_counts": [
+                    14338,
+                    6644,
+                    6548,
+                    2470
+                ]
+            },
+            "29": {
+                "status": "success",
+                "agreement_percentage": 73.9267,
+                "adjusted_rand_index": 0.556958,
+                "inertia": 150598.640625,
+                "iterations": 3,
+                "cluster_counts": [
+                    10459,
+                    11428,
+                    1097,
+                    7016
+                ]
+            },
+            "57": {
+                "status": "success",
+                "agreement_percentage": 66.0667,
+                "adjusted_rand_index": 0.494866,
+                "inertia": 153260.234375,
+                "iterations": 1,
+                "cluster_counts": [
+                    8597,
+                    13760,
+                    5731,
+                    1912
+                ]
+            },
+            "101": {
+                "status": "success",
+                "agreement_percentage": 70.6367,
+                "adjusted_rand_index": 0.521156,
+                "inertia": 150331.21875,
+                "iterations": 2,
+                "cluster_counts": [
+                    10789,
+                    10325,
+                    1028,
+                    7858
+                ]
+            },
+            "202": {
+                "status": "success",
+                "agreement_percentage": 76.6,
+                "adjusted_rand_index": 0.621868,
+                "inertia": 151724.109375,
+                "iterations": 4,
+                "cluster_counts": [
+                    11331,
+                    11518,
+                    1056,
+                    6095
+                ]
+            },
+            "303": {
+                "status": "success",
+                "agreement_percentage": 55.8667,
+                "adjusted_rand_index": 0.298329,
+                "inertia": 170679.265625,
+                "iterations": 3,
+                "cluster_counts": [
+                    3937,
+                    7718,
+                    6582,
+                    11763
+                ]
+            },
+            "404": {
+                "status": "success",
+                "agreement_percentage": 63.2967,
+                "adjusted_rand_index": 0.399292,
+                "inertia": 161831.609375,
+                "iterations": 3,
+                "cluster_counts": [
+                    6603,
+                    12679,
+                    7822,
+                    2896
+                ]
+            },
+            "505": {
+                "status": "success",
+                "agreement_percentage": 74.18,
+                "adjusted_rand_index": 0.549991,
+                "inertia": 150153.46875,
+                "iterations": 1,
+                "cluster_counts": [
+                    7033,
+                    11790,
+                    1056,
+                    10121
+                ]
+            },
+            "606": {
+                "status": "success",
+                "agreement_percentage": 72.7633,
+                "adjusted_rand_index": 0.601417,
+                "inertia": 148722.734375,
+                "iterations": 2,
+                "cluster_counts": [
+                    15063,
+                    8842,
+                    781,
+                    5314
+                ]
+            },
+            "707": {
+                "status": "success",
+                "agreement_percentage": 51.6533,
+                "adjusted_rand_index": 0.297724,
+                "inertia": 173389.03125,
+                "iterations": 4,
+                "cluster_counts": [
+                    4606,
+                    9568,
+                    8486,
+                    7340
+                ]
+            }
+        },
+        "0.1": {
+            "11": {
+                "status": "success",
+                "agreement_percentage": 56.98,
+                "adjusted_rand_index": 0.299678,
+                "inertia": 175490.203125,
+                "iterations": 2,
+                "cluster_counts": [
+                    14338,
+                    6644,
+                    6548,
+                    2470
+                ]
+            },
+            "29": {
+                "status": "success",
+                "agreement_percentage": 46.9533,
+                "adjusted_rand_index": 0.248702,
+                "inertia": 183725.140625,
+                "iterations": 3,
+                "cluster_counts": [
+                    6882,
+                    9145,
+                    8395,
+                    5578
+                ]
+            },
+            "57": {
+                "status": "success",
+                "agreement_percentage": 66.0667,
+                "adjusted_rand_index": 0.494866,
+                "inertia": 153260.234375,
+                "iterations": 1,
+                "cluster_counts": [
+                    8597,
+                    13760,
+                    5731,
+                    1912
+                ]
+            },
+            "101": {
+                "status": "success",
+                "agreement_percentage": 51.1933,
+                "adjusted_rand_index": 0.332174,
+                "inertia": 174216.625,
+                "iterations": 3,
+                "cluster_counts": [
+                    6669,
+                    9185,
+                    11422,
+                    2724
+                ]
+            },
+            "202": {
+                "status": "success",
+                "agreement_percentage": 54.7867,
+                "adjusted_rand_index": 0.261837,
+                "inertia": 192720.71875,
+                "iterations": 4,
+                "cluster_counts": [
+                    8752,
+                    12386,
+                    5476,
+                    3386
+                ]
+            },
+            "303": {
+                "status": "success",
+                "agreement_percentage": 55.8667,
+                "adjusted_rand_index": 0.298329,
+                "inertia": 170679.265625,
+                "iterations": 3,
+                "cluster_counts": [
+                    3937,
+                    7718,
+                    6582,
+                    11763
+                ]
+            },
+            "404": {
+                "status": "success",
+                "agreement_percentage": 63.2967,
+                "adjusted_rand_index": 0.399292,
+                "inertia": 161831.609375,
+                "iterations": 3,
+                "cluster_counts": [
+                    6603,
+                    12679,
+                    7822,
+                    2896
+                ]
+            },
+            "505": {
+                "status": "success",
+                "agreement_percentage": 45.65,
+                "adjusted_rand_index": 0.227873,
+                "inertia": 174203.234375,
+                "iterations": 5,
+                "cluster_counts": [
+                    6936,
+                    8370,
+                    9104,
+                    5590
+                ]
+            },
+            "606": {
+                "status": "success",
+                "agreement_percentage": 72.6233,
+                "adjusted_rand_index": 0.571812,
+                "inertia": 157397.03125,
+                "iterations": 3,
+                "cluster_counts": [
+                    11490,
+                    10258,
+                    6464,
+                    1788
+                ]
+            },
+            "707": {
+                "status": "success",
+                "agreement_percentage": 51.6533,
+                "adjusted_rand_index": 0.297724,
+                "inertia": 173389.03125,
+                "iterations": 4,
+                "cluster_counts": [
+                    4606,
+                    9568,
+                    8486,
+                    7340
+                ]
+            }
+        }
+    },
+    "limitations": [
+        "Agreement is measured against the existing reference model",
+        "Cluster labels are aligned before calculating agreement",
+        "All experiments use fixed training and evaluation samples",
+        "Higher agreement does not establish environmental accuracy",
+        "Cluster counts are evaluation-set predictions, not training frequencies"
+    ]
+}

@@ -1,0 +1,342 @@
+{
+    "cluster_count": 4,
+    "reference_model": "C:\\EVS\\outputs\\classification\\experiments\\k4\\k4_kmeans_model.joblib",
+    "training_samples": 60000,
+    "evaluation_samples": 30000,
+    "random_seeds": [
+        7,
+        21,
+        84,
+        123,
+        2026
+    ],
+    "successful_experiments": 5,
+    "failed_experiments": 0,
+    "mean_agreement_percentage": 81.814,
+    "minimum_agreement_percentage": 60.4033,
+    "maximum_agreement_percentage": 98.8967,
+    "results": {
+        "7": {
+            "status": "success",
+            "overall_agreement_percentage": 60.4033,
+            "overall_adjusted_rand_index": 0.386717,
+            "candidate_to_reference_mapping": {
+                "2": 0,
+                "1": 1,
+                "0": 2,
+                "3": 3
+            },
+            "confusion_matrix": [
+                [
+                    23,
+                    6049,
+                    11575,
+                    0
+                ],
+                [
+                    342,
+                    0,
+                    0,
+                    28
+                ],
+                [
+                    5743,
+                    5307,
+                    0,
+                    130
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    803
+                ]
+            ],
+            "per_scene": {
+                "scene_001": {
+                    "agreement_percentage": 72.52,
+                    "adjusted_rand_index": 0.53046
+                },
+                "scene_002": {
+                    "agreement_percentage": 56.94,
+                    "adjusted_rand_index": 0.322015
+                },
+                "scene_003": {
+                    "agreement_percentage": 51.94,
+                    "adjusted_rand_index": 0.334454
+                },
+                "scene_004": {
+                    "agreement_percentage": 72.34,
+                    "adjusted_rand_index": 0.543761
+                },
+                "scene_005": {
+                    "agreement_percentage": 75.6,
+                    "adjusted_rand_index": 0.463586
+                },
+                "scene_006": {
+                    "agreement_percentage": 33.08,
+                    "adjusted_rand_index": 0.019198
+                }
+            }
+        },
+        "21": {
+            "status": "success",
+            "overall_agreement_percentage": 92.79,
+            "overall_adjusted_rand_index": 0.759644,
+            "candidate_to_reference_mapping": {
+                "1": 0,
+                "3": 1,
+                "0": 2,
+                "2": 3
+            },
+            "confusion_matrix": [
+                [
+                    1914,
+                    15733,
+                    0,
+                    0
+                ],
+                [
+                    2,
+                    0,
+                    1,
+                    367
+                ],
+                [
+                    10934,
+                    0,
+                    240,
+                    6
+                ],
+                [
+                    0,
+                    0,
+                    803,
+                    0
+                ]
+            ],
+            "per_scene": {
+                "scene_001": {
+                    "agreement_percentage": 96.3,
+                    "adjusted_rand_index": 0.863124
+                },
+                "scene_002": {
+                    "agreement_percentage": 92.66,
+                    "adjusted_rand_index": 0.736613
+                },
+                "scene_003": {
+                    "agreement_percentage": 91.18,
+                    "adjusted_rand_index": 0.743166
+                },
+                "scene_004": {
+                    "agreement_percentage": 94.84,
+                    "adjusted_rand_index": 0.852643
+                },
+                "scene_005": {
+                    "agreement_percentage": 95.42,
+                    "adjusted_rand_index": 0.802373
+                },
+                "scene_006": {
+                    "agreement_percentage": 86.34,
+                    "adjusted_rand_index": 0.472512
+                }
+            }
+        },
+        "84": {
+            "status": "success",
+            "overall_agreement_percentage": 98.8967,
+            "overall_adjusted_rand_index": 0.962797,
+            "candidate_to_reference_mapping": {
+                "1": 0,
+                "3": 1,
+                "2": 2,
+                "0": 3
+            },
+            "confusion_matrix": [
+                [
+                    0,
+                    17380,
+                    267,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    2,
+                    367
+                ],
+                [
+                    61,
+                    0,
+                    11119,
+                    0
+                ],
+                [
+                    803,
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "per_scene": {
+                "scene_001": {
+                    "agreement_percentage": 99.52,
+                    "adjusted_rand_index": 0.98173
+                },
+                "scene_002": {
+                    "agreement_percentage": 98.66,
+                    "adjusted_rand_index": 0.949012
+                },
+                "scene_003": {
+                    "agreement_percentage": 98.52,
+                    "adjusted_rand_index": 0.958585
+                },
+                "scene_004": {
+                    "agreement_percentage": 99.3,
+                    "adjusted_rand_index": 0.982818
+                },
+                "scene_005": {
+                    "agreement_percentage": 99.2,
+                    "adjusted_rand_index": 0.963603
+                },
+                "scene_006": {
+                    "agreement_percentage": 98.18,
+                    "adjusted_rand_index": 0.925071
+                }
+            }
+        },
+        "123": {
+            "status": "success",
+            "overall_agreement_percentage": 68.01,
+            "overall_adjusted_rand_index": 0.464254,
+            "candidate_to_reference_mapping": {
+                "0": 0,
+                "1": 1,
+                "3": 2,
+                "2": 3
+            },
+            "confusion_matrix": [
+                [
+                    13216,
+                    72,
+                    0,
+                    4359
+                ],
+                [
+                    0,
+                    351,
+                    19,
+                    0
+                ],
+                [
+                    0,
+                    4953,
+                    193,
+                    6034
+                ],
+                [
+                    0,
+                    1,
+                    802,
+                    0
+                ]
+            ],
+            "per_scene": {
+                "scene_001": {
+                    "agreement_percentage": 67.8,
+                    "adjusted_rand_index": 0.629367
+                },
+                "scene_002": {
+                    "agreement_percentage": 66.02,
+                    "adjusted_rand_index": 0.505229
+                },
+                "scene_003": {
+                    "agreement_percentage": 67.46,
+                    "adjusted_rand_index": 0.365603
+                },
+                "scene_004": {
+                    "agreement_percentage": 80.68,
+                    "adjusted_rand_index": 0.629727
+                },
+                "scene_005": {
+                    "agreement_percentage": 78.6,
+                    "adjusted_rand_index": 0.596701
+                },
+                "scene_006": {
+                    "agreement_percentage": 47.5,
+                    "adjusted_rand_index": -0.019869
+                }
+            }
+        },
+        "2026": {
+            "status": "success",
+            "overall_agreement_percentage": 88.97,
+            "overall_adjusted_rand_index": 0.703437,
+            "candidate_to_reference_mapping": {
+                "1": 0,
+                "0": 1,
+                "3": 2,
+                "2": 3
+            },
+            "confusion_matrix": [
+                [
+                    44,
+                    15521,
+                    0,
+                    2082
+                ],
+                [
+                    369,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    1004,
+                    0,
+                    177,
+                    9999
+                ],
+                [
+                    1,
+                    0,
+                    802,
+                    0
+                ]
+            ],
+            "per_scene": {
+                "scene_001": {
+                    "agreement_percentage": 90.56,
+                    "adjusted_rand_index": 0.801393
+                },
+                "scene_002": {
+                    "agreement_percentage": 90.14,
+                    "adjusted_rand_index": 0.732107
+                },
+                "scene_003": {
+                    "agreement_percentage": 88.74,
+                    "adjusted_rand_index": 0.688299
+                },
+                "scene_004": {
+                    "agreement_percentage": 93.22,
+                    "adjusted_rand_index": 0.817576
+                },
+                "scene_005": {
+                    "agreement_percentage": 92.06,
+                    "adjusted_rand_index": 0.794011
+                },
+                "scene_006": {
+                    "agreement_percentage": 79.1,
+                    "adjusted_rand_index": 0.290551
+                }
+            }
+        }
+    },
+    "limitations": [
+        "Agreement is measured against the existing K=4 model",
+        "Cluster identities are matched before calculating agreement",
+        "Evaluation uses sampled pixels, not every pixel",
+        "Reproducibility does not establish land-cover accuracy",
+        "The reference model is not modified"
+    ]
+}

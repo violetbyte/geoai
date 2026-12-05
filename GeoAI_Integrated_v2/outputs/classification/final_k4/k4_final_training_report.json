@@ -1,0 +1,273 @@
+{
+    "model": "MiniBatchKMeans",
+    "model_path": "C:\\EVS\\outputs\\classification\\final_k4\\models\\k4_final_model.joblib",
+    "cluster_count": 4,
+    "feature_count": 6,
+    "feature_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "NDVI",
+        "NDWI"
+    ],
+    "configuration": {
+        "n_clusters": 4,
+        "init": "k-means++",
+        "n_init": 20,
+        "batch_size": 4096,
+        "max_iter": 100,
+        "max_no_improvement": 10,
+        "reassignment_ratio": 0.01,
+        "tol": 0.001,
+        "random_state": 42
+    },
+    "training": {
+        "total_samples": 60000,
+        "sample_seed": 999,
+        "samples_per_scene": 10000,
+        "inertia": 124277.703125,
+        "iterations": 2,
+        "scene_details": [
+            {
+                "scene": "scene_001_features",
+                "valid_pixels": 2415109,
+                "training_samples": 10000
+            },
+            {
+                "scene": "scene_002_features",
+                "valid_pixels": 2415109,
+                "training_samples": 10000
+            },
+            {
+                "scene": "scene_003_features",
+                "valid_pixels": 2495520,
+                "training_samples": 10000
+            },
+            {
+                "scene": "scene_004_features",
+                "valid_pixels": 2509051,
+                "training_samples": 10000
+            },
+            {
+                "scene": "scene_005_features",
+                "valid_pixels": 2228127,
+                "training_samples": 10000
+            },
+            {
+                "scene": "scene_006_features",
+                "valid_pixels": 2228128,
+                "training_samples": 10000
+            }
+        ]
+    },
+    "cluster_centers": [
+        [
+            0.5822075009346008,
+            0.5427026748657227,
+            0.578099250793457,
+            -0.31556957960128784,
+            -0.5342901945114136,
+            0.5994598269462585
+        ],
+        [
+            3.4559741020202637,
+            4.006311416625977,
+            3.532362699508667,
+            0.3087203800678253,
+            -1.7351948022842407,
+            2.0588955879211426
+        ],
+        [
+            -0.3498271703720093,
+            -0.3740808367729187,
+            -0.3967887759208679,
+            0.29088789224624634,
+            0.42198318243026733,
+            -0.4626895487308502
+        ],
+        [
+            -0.056893132627010345,
+            -0.2828524112701416,
+            -0.294667512178421,
+            -3.6743030548095703,
+            -3.8633368015289307,
+            6.382826805114746
+        ]
+    ],
+    "scenes_discovered": 6,
+    "scenes_successful": 6,
+    "scenes_failed": 0,
+    "scene_results": [
+        {
+            "input": "scene_001_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_001_features_k4_final_clusters.tif",
+            "width": 1609,
+            "height": 1501,
+            "valid_pixels": 2415109,
+            "invalid_pixels": 0,
+            "total_pixels": 2415109,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 901148,
+                    "percentage": 37.3129
+                },
+                "2": {
+                    "pixels": 8218,
+                    "percentage": 0.3403
+                },
+                "3": {
+                    "pixels": 1466597,
+                    "percentage": 60.7259
+                },
+                "4": {
+                    "pixels": 39146,
+                    "percentage": 1.6209
+                }
+            }
+        },
+        {
+            "input": "scene_002_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_002_features_k4_final_clusters.tif",
+            "width": 1609,
+            "height": 1501,
+            "valid_pixels": 2415109,
+            "invalid_pixels": 0,
+            "total_pixels": 2415109,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1126664,
+                    "percentage": 46.6506
+                },
+                "2": {
+                    "pixels": 12223,
+                    "percentage": 0.5061
+                },
+                "3": {
+                    "pixels": 1261329,
+                    "percentage": 52.2266
+                },
+                "4": {
+                    "pixels": 14893,
+                    "percentage": 0.6167
+                }
+            }
+        },
+        {
+            "input": "scene_003_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_003_features_k4_final_clusters.tif",
+            "width": 1586,
+            "height": 1582,
+            "valid_pixels": 2495520,
+            "invalid_pixels": 13532,
+            "total_pixels": 2509052,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1147979,
+                    "percentage": 46.0016
+                },
+                "2": {
+                    "pixels": 267412,
+                    "percentage": 10.7157
+                },
+                "3": {
+                    "pixels": 991734,
+                    "percentage": 39.7406
+                },
+                "4": {
+                    "pixels": 88395,
+                    "percentage": 3.5421
+                }
+            }
+        },
+        {
+            "input": "scene_004_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_004_features_k4_final_clusters.tif",
+            "width": 1586,
+            "height": 1582,
+            "valid_pixels": 2509051,
+            "invalid_pixels": 1,
+            "total_pixels": 2509052,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 625385,
+                    "percentage": 24.9252
+                },
+                "2": {
+                    "pixels": 182310,
+                    "percentage": 7.2661
+                },
+                "3": {
+                    "pixels": 1668651,
+                    "percentage": 66.5053
+                },
+                "4": {
+                    "pixels": 32705,
+                    "percentage": 1.3035
+                }
+            }
+        },
+        {
+            "input": "scene_005_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_005_features_k4_final_clusters.tif",
+            "width": 1624,
+            "height": 1372,
+            "valid_pixels": 2228127,
+            "invalid_pixels": 1,
+            "total_pixels": 2228128,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 507608,
+                    "percentage": 22.7818
+                },
+                "2": {
+                    "pixels": 11370,
+                    "percentage": 0.5103
+                },
+                "3": {
+                    "pixels": 1702213,
+                    "percentage": 76.3966
+                },
+                "4": {
+                    "pixels": 6936,
+                    "percentage": 0.3113
+                }
+            }
+        },
+        {
+            "input": "scene_006_features.tif",
+            "output": "C:\\EVS\\outputs\\classification\\final_k4\\cluster_maps\\scene_006_features_k4_final_clusters.tif",
+            "width": 1624,
+            "height": 1372,
+            "valid_pixels": 2228128,
+            "invalid_pixels": 0,
+            "total_pixels": 2228128,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1941085,
+                    "percentage": 87.1173
+                },
+                "2": {
+                    "pixels": 13708,
+                    "percentage": 0.6152
+                },
+                "3": {
+                    "pixels": 272388,
+                    "percentage": 12.225
+                },
+                "4": {
+                    "pixels": 947,
+                    "percentage": 0.0425
+                }
+            }
+        }
+    ],
+    "failures": [],
+    "limitations": [
+        "Clusters are unsupervised spectral groups",
+        "Cluster IDs do not represent verified land-cover classes",
+        "No ground-truth labels are available for accuracy assessment",
+        "Input features must use the existing normalization parameters",
+        "Environmental interpretation remains provisional"
+    ]
+}

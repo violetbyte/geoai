@@ -1,0 +1,75 @@
+{
+    "method": "Global median and IQR scaling",
+    "features": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "NDVI",
+        "NDWI"
+    ],
+    "parameters": {
+        "B02": {
+            "median": 0.05169999971985817,
+            "q1": 0.04089999943971634,
+            "q3": 0.06930000334978104,
+            "iqr": 0.028400003910064697
+        },
+        "B03": {
+            "median": 0.07209999859333038,
+            "q1": 0.06120000034570694,
+            "q3": 0.08720000088214874,
+            "iqr": 0.026000000536441803
+        },
+        "B04": {
+            "median": 0.06539999693632126,
+            "q1": 0.04800000041723251,
+            "q3": 0.08619999885559082,
+            "iqr": 0.03819999843835831
+        },
+        "B08": {
+            "median": 0.25110924243927,
+            "q1": 0.2207455337047577,
+            "q3": 0.28232061862945557,
+            "iqr": 0.061575084924697876
+        },
+        "NDVI": {
+            "median": 0.5795348882675171,
+            "q1": 0.441565603017807,
+            "q3": 0.6866415143013,
+            "iqr": 0.24507591128349304
+        },
+        "NDWI": {
+            "median": -0.5465647578239441,
+            "q1": -0.6183804869651794,
+            "q3": -0.4581201672554016,
+            "iqr": 0.16026031970977783
+        }
+    },
+    "scenes": {
+        "scene_001_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_001_features.tif",
+            "valid_pixels": 2415109
+        },
+        "scene_002_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_002_features.tif",
+            "valid_pixels": 2415109
+        },
+        "scene_003_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_003_features.tif",
+            "valid_pixels": 2495520
+        },
+        "scene_004_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_004_features.tif",
+            "valid_pixels": 2509051
+        },
+        "scene_005_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_005_features.tif",
+            "valid_pixels": 2228127
+        },
+        "scene_006_features": {
+            "output": "C:\\EVS\\data\\processed\\normalized_features\\scene_006_features.tif",
+            "valid_pixels": 2228128
+        }
+    }
+}

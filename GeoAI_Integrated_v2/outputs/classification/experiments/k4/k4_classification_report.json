@@ -1,0 +1,193 @@
+{
+    "algorithm": "MiniBatchKMeans",
+    "clusters": 4,
+    "features": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "NDVI",
+        "NDWI"
+    ],
+    "training_samples": 60000,
+    "model_path": "C:\\EVS\\outputs\\classification\\experiments\\k4\\k4_kmeans_model.joblib",
+    "cluster_centers": [
+        [
+            -0.24946679174900055,
+            -0.27995309233665466,
+            -0.2951870858669281,
+            0.2146206945180893,
+            0.31727296113967896,
+            -0.3492569327354431
+        ],
+        [
+            -0.14904609322547913,
+            -0.42445361614227295,
+            -0.371082067489624,
+            -3.6903982162475586,
+            -3.796846866607666,
+            6.310449600219727
+        ],
+        [
+            0.7478552460670471,
+            0.7276480793952942,
+            0.7693691253662109,
+            -0.36675864458084106,
+            -0.6867196559906006,
+            0.7700620889663696
+        ],
+        [
+            3.8780324459075928,
+            4.537109375,
+            3.9337868690490723,
+            0.41183245182037354,
+            -1.8440371751785278,
+            2.22135853767395
+        ]
+    ],
+    "results": {
+        "scene_001": {
+            "status": "success",
+            "valid_pixels": 2415109,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1583581,
+                    "percentage": 65.5698
+                },
+                "2": {
+                    "pixels": 39218,
+                    "percentage": 1.6239
+                },
+                "3": {
+                    "pixels": 786212,
+                    "percentage": 32.5539
+                },
+                "4": {
+                    "pixels": 6098,
+                    "percentage": 0.2525
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_001_k4_clusters.tif"
+        },
+        "scene_002": {
+            "status": "success",
+            "valid_pixels": 2415109,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1516234,
+                    "percentage": 62.7812
+                },
+                "2": {
+                    "pixels": 14889,
+                    "percentage": 0.6165
+                },
+                "3": {
+                    "pixels": 875150,
+                    "percentage": 36.2365
+                },
+                "4": {
+                    "pixels": 8836,
+                    "percentage": 0.3659
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_002_k4_clusters.tif"
+        },
+        "scene_003": {
+            "status": "success",
+            "valid_pixels": 2495520,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1173218,
+                    "percentage": 47.013
+                },
+                "2": {
+                    "pixels": 87748,
+                    "percentage": 3.5162
+                },
+                "3": {
+                    "pixels": 1019881,
+                    "percentage": 40.8685
+                },
+                "4": {
+                    "pixels": 214673,
+                    "percentage": 8.6023
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_003_k4_clusters.tif"
+        },
+        "scene_004": {
+            "status": "success",
+            "valid_pixels": 2509051,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1786495,
+                    "percentage": 71.202
+                },
+                "2": {
+                    "pixels": 33760,
+                    "percentage": 1.3455
+                },
+                "3": {
+                    "pixels": 540458,
+                    "percentage": 21.5403
+                },
+                "4": {
+                    "pixels": 148338,
+                    "percentage": 5.9121
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_004_k4_clusters.tif"
+        },
+        "scene_005": {
+            "status": "success",
+            "valid_pixels": 2228127,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 1834457,
+                    "percentage": 82.3318
+                },
+                "2": {
+                    "pixels": 7318,
+                    "percentage": 0.3284
+                },
+                "3": {
+                    "pixels": 378368,
+                    "percentage": 16.9814
+                },
+                "4": {
+                    "pixels": 7984,
+                    "percentage": 0.3583
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_005_k4_clusters.tif"
+        },
+        "scene_006": {
+            "status": "success",
+            "valid_pixels": 2228128,
+            "cluster_distribution": {
+                "1": {
+                    "pixels": 574784,
+                    "percentage": 25.7967
+                },
+                "2": {
+                    "pixels": 814,
+                    "percentage": 0.0365
+                },
+                "3": {
+                    "pixels": 1644863,
+                    "percentage": 73.8226
+                },
+                "4": {
+                    "pixels": 7667,
+                    "percentage": 0.3441
+                }
+            },
+            "output": "C:\\EVS\\outputs\\classification\\experiments\\k4\\cluster_maps\\scene_006_k4_clusters.tif"
+        }
+    },
+    "limitations": [
+        "Experimental model; does not replace the existing K=6 model",
+        "Cluster IDs are specific to this fitted model",
+        "No ground-truth land-cover labels are available"
+    ]
+}
