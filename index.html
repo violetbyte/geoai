@@ -315,15 +315,18 @@ function drawImg(cv,u,fit){cv._u=u;const x=cv.getContext('2d'),ph=t=>{cv.width=8
   cv.width=800;cv.height=500;x.fillStyle='#04100b';x.fillRect(0,0,800,500);const s=Math.min(800/w0,500/h0);x.imageSmoothingEnabled=!/(k4|vegetation|patches|habitat|veg_change)\.png/.test(u);x.drawImage(im,(800-w0*s)/2,(500-h0*s)/2,w0*s,h0*s)};
  im.onerror=()=>{if(cv._u===u)ph('Could not load layer from the backend')};im.src=u}
 /* ---- connection ---- */
-async function connect(){const c=[];try{const q=new URLSearchParams(location.search).get('api');if(q){localStorage.setItem('geoai_api',q.replace(/\/+$/,''));c.push(q.replace(/\/+$/,''))}}catch(e){}try{const s=localStorage.getItem('geoai_api');s&&c.push(s)}catch(e){}
- if(location.protocol.startsWith('http'))c.push(location.origin);c.push('http://localhost:8000','http://127.0.0.1:8000');
- for(const b of [...new Set(c)]){try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),2500),r=await fetch(b+'/health',{signal:ctl.signal});clearTimeout(t);
-  if(r.ok&&(await r.json()).status=='ok'){api.base=b;api.online=true;await refreshRuns();return true}}catch(e){}}
- const DEF='https://geoai-api-m4yq.onrender.com';
- if(!c.includes(DEF)&&location.origin!==DEF){api.waking=true;setMode();
-  try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),90000),r=await fetch(DEF+'/health',{signal:ctl.signal});clearTimeout(t);
-   if(r.ok&&(await r.json()).status=='ok'){api.base=DEF;api.online=true;api.waking=false;await refreshRuns();return true}}catch(e){}}
- api.waking=false;api.online=false;setMode();return false}
+async function connect(){
+ const DEF='https://geoai-api-m4yq.onrender.com',LOC=['localhost','127.0.0.1','[::1]',''].includes(location.hostname),isL=u=>/^https?:\/\/(localhost|127\.0\.0\.1|\[::1\])/.test(u),c=[];
+ try{const q=new URLSearchParams(location.search).get('api');if(q&&(LOC||!isL(q))){const v=q.replace(/\/+$/,'');localStorage.setItem('geoai_api',v);c.push(v)}}catch(e){}
+ try{const s=localStorage.getItem('geoai_api');if(s&&!LOC&&isL(s))localStorage.removeItem('geoai_api');else if(s)c.push(s)}catch(e){}
+ if(LOC){if(location.protocol.startsWith('http'))c.push(location.origin);c.push('http://localhost:8000','http://127.0.0.1:8000',DEF)}
+ else{if(location.origin===DEF)c.push(DEF);else c.push(DEF)}
+ api.waking=true;setMode();
+ for(const b of [...new Set(c)]){const long=b===DEF;
+  for(let k=0;k<(long?3:1);k++){try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),long?40000:2500),r=await fetch(b+'/health',{signal:ctl.signal,cache:'no-store'});clearTimeout(t);
+   if(r.ok&&(await r.json()).status=='ok'){api.base=b;api.online=true;api.waking=false;await refreshRuns();keepAwake();return true}}catch(e){}}}
+ api.waking=false;api.online=false;setMode();setTimeout(()=>connect().then(ok=>{if(ok)go()}),15000);return false}
+let KA=null;function keepAwake(){if(KA)return;KA=setInterval(()=>{fetch(api.base+'/health',{cache:'no-store'}).catch(()=>{})},240000)}
 async function refreshRuns(want){try{RUNS=await api.runs()}catch(e){RUNS=[]}
  want=want||(LIVE&&LIVE.run_id)||(RUNS.find(r=>r.status!='FAILED')||{}).run_id;if(want){try{await loadRun(want)}catch(e){toast('Could not load run: '+e.message)}}setMode()}
 async function loadRun(id){LIVE=await api.run(id);S.sc=LIVE.scenes.length-1;const mp=mainPair();S.pair=mp?LIVE.pairs.indexOf(mp):0;S.ca=0;S.cb=LIVE.scenes.length-1;fillRg();setMode()}
